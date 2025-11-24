@@ -1,5 +1,6 @@
-![alt](C:\Users\Usuario\Downloads)
 
+
+![Documento A4 portada de proyecto de medicina ilustrativo creativo morado y beis](https://github.com/user-attachments/assets/bdd84afd-d7c8-4791-abf2-19deb7883e66)
 
 
 

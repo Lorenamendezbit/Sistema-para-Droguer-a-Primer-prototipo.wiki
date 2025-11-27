@@ -54,11 +54,9 @@ Es la interfaz inicial del programa, desde donde se podrá acceder a todos los m
 Estará dividido en:
 
 * **Usuarios**: administración interna del sistema
-* **Clientes**: registro y atención de clientes
-* **Inventario**
-* **Facturación y Métodos de Pago**
-* **Notificaciones / Alertas**
-* **Estadísticas**
+* **Clientes**: registro de clientes
+* **Inventario / Alertas**
+* **Facturación/ Estadísticas**
 
 ---
 
@@ -93,7 +91,7 @@ Permite:
 * Registrar empleados
 * Editar datos
 * Eliminar usuarios
-* Asignar roles según funciones (administrador, vendedor, auxiliar, etc.)
+* Asignar roles según funciones (administrador, usuario)
 
 ---
 
@@ -104,7 +102,6 @@ Permite:
 * Registrar nuevos clientes
 * Modificar datos
 * Eliminar registros
-* Mantener historial de compras o preferencias
 
 ---
 
@@ -114,7 +111,6 @@ Este módulo permitirá:
 
 * Registrar ventas
 * Generar facturas
-* Guardar métodos de pago (efectivo, tarjeta, transferencia, etc.)
 * Mostrar estadísticas básicas como:
 
   * Productos más vendidos
